@@ -1,27 +1,27 @@
 {
   "id": "87d70261-0174-4c2c-b060-fecf4a0bf1e8",
   "name": "Pages v0.113b",
-  "game_version": "0.113.1",
+  "game_version": "0.114.0",
   "created_by": "WesBosch",
   "mods": [
     {
-      "mod_version_id": "5685d7ca-97be-4974-9086-efe773ddf990",
+      "mod_version_id": "a2e1bfdd-b82e-4de8-9315-c65dd56c38c6",
       "name": "BaseLib",
-      "version": "v3.4.8",
+      "version": "v3.4.9",
       "source": "github:Alchyr/BaseLib-StS2",
-      "hash": "cee134554ce4f8ca7d75fcb77fbd28af7ab77f7c8e278e3d224cd106e38e7731",
+      "hash": "fbc867299d10c1d754bd04891dda02841bb6c4e17386c51ed9404de07da19a80",
       "files": [
-        "BaseLib\\BaseLib.dll",
-        "BaseLib\\BaseLib.json",
-        "BaseLib\\BaseLib.pck",
-        "BaseLib\\BaseLibCompatibilityHelper.dll",
-        "BaseLib\\BaseLibCompatibilityHelper.json"
+        "3737335127\\BaseLib\\BaseLib.dll",
+        "3737335127\\BaseLib\\BaseLib.json",
+        "3737335127\\BaseLib\\BaseLib.pck",
+        "3737335127\\BaseLib\\BaseLibCompatibilityHelper.dll",
+        "3737335127\\BaseLib\\BaseLibCompatibilityHelper.json"
       ],
       "folder_name": "BaseLib",
       "mod_id": "BaseLib",
       "enabled": true,
-      "bundle_url": "https://github.com/WesBosch/sts2mm-profiles/releases/download/bundles/BaseLib_v3.4.8_03de327a.zip",
-      "bundle_sha256": "03de327a883fce7b3307cd746f25b6bb29906114b5e34dcdb89fab5ae33e70c4"
+      "bundle_url": "https://github.com/WesBosch/sts2mm-profiles/releases/download/bundles/BaseLib_v3.4.9_994b3717.zip",
+      "bundle_sha256": "994b37179aae053b21e37840bc6285ef9ffc48953be7f42efec517d602dc4be0"
     },
     {
       "mod_version_id": "40f75c3e-c1dd-47c9-a400-858ad29c91fc",
@@ -41,21 +41,21 @@
       "bundle_sha256": "3966fd23813432cd907271accde25b335e4f2821308078bf85876ce2595365a9"
     },
     {
-      "mod_version_id": "50fb9025-2a0f-4565-9493-12fa68c17435",
+      "mod_version_id": "05586a05-257a-42a8-874d-9612f38b36c4",
       "name": "Watcher",
-      "version": "1.5.5",
+      "version": "1.5.18",
       "source": "nexus:slaythespire2/mods/46",
-      "hash": "2d7365e199a3d2b1b0004da856ad8b0cc5476f7b9e7307e5c492b80cf066c9f3",
+      "hash": "a1f1380eba804559dc865f68165bf7868e51d880a3751f61e39e969f3e3a3098",
       "files": [
-        "Watcher\\Watcher\\Watcher.dll",
-        "Watcher\\Watcher\\Watcher.json",
-        "Watcher\\Watcher\\Watcher.pck"
+        "Watcher\\Watcher.dll",
+        "Watcher\\Watcher.json",
+        "Watcher\\Watcher.pck"
       ],
       "folder_name": "Watcher",
       "mod_id": "Watcher",
       "enabled": true,
-      "bundle_url": "https://github.com/WesBosch/sts2mm-profiles/releases/download/bundles/Watcher_v1.5.5_2f234659.zip",
-      "bundle_sha256": "2f234659440d64b7065f02e569041051f33a531cca91b5758826716c581b88e1"
+      "bundle_url": "https://github.com/WesBosch/sts2mm-profiles/releases/download/bundles/Watcher_v1.5.18_c10e489b.zip",
+      "bundle_sha256": "c10e489bd903ff67a80928af35cb17ae560c3c3503138e0f8c33ded3d34dd82f"
     },
     {
       "mod_version_id": "d8f8fd57-3437-4141-8eae-bde7e0ce84b3",
@@ -1290,11 +1290,29 @@
       ],
       "folder_name": "3815705717",
       "enabled": true,
-      "bundle_url": "https://github.com/WesBosch/sts2mm-profiles/releases/download/bundles/config_v0.0.0_382b6a26.zip",
-      "bundle_sha256": "382b6a263c564fb0716ef4fa2827563810ea0bc88978effde0e1b4fe6f8a1519"
+      "bundle_url": "https://github.com/WesBosch/sts2mm-profiles/releases/download/bundles/config_v0.0.0_99f56f17.zip",
+      "bundle_sha256": "99f56f17855c7a640a36fee73535d40d69bf537a623c2c3d7c1fd479acbd06e7"
+    },
+    {
+      "mod_version_id": "7acfa99a-f534-4cff-a5a2-000c1db6fa19",
+      "name": "Sarakt the Celestial Sovereign",
+      "version": "v0.6.0",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3758992294",
+      "hash": "5f7dfb3cdf404bb325db337a6d9f655979294ecbb8e36c67ae1c7bc475341275",
+      "files": [
+        "3758992294\\README.md",
+        "3758992294\\SaraktTheCube.dll",
+        "3758992294\\SaraktTheCube.json",
+        "3758992294\\SaraktTheCube.pck"
+      ],
+      "folder_name": "3758992294",
+      "mod_id": "SaraktTheCube",
+      "enabled": true,
+      "bundle_url": "https://github.com/WesBosch/sts2mm-profiles/releases/download/bundles/Sarakt_the_Celestial_Sovereign_v0.6.0_94192259.zip",
+      "bundle_sha256": "94192259017bb158b7ecd173ab8608e6934036b59fff5d4304225c2560cf6bca"
     }
   ],
   "created_at": "2026-07-07T21:43:16.235938200Z",
-  "updated_at": "2026-11-26T08:29:18.710494600Z",
+  "updated_at": "2026-11-29T21:22:44.102361400Z",
   "public": true
 }
